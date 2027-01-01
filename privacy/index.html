@@ -80,11 +80,13 @@
           Job Walk App keeps sign-in details, photos, notes, invites, and share
           links for 2 years. The information may be deleted after two years.
         </p>
-        <div class="pending">
-          <strong>Earlier deletion requests</strong>
-          Whether a request to delete that information sooner than 2 years is
-          honored will be added.
-        </div>
+        <p>
+          Deletion sooner than 2 years has to be specifically requested at the
+          time of subscription cancellation, by email to
+          <a href="mailto:support@servicenotificationinc.com"
+            >support@servicenotificationinc.com</a
+          >.
+        </p>
 
         <h2>How information is protected</h2>
         <p>
@@ -93,19 +95,35 @@
           login is saved. The subscription holder can invite people with Admin
           or Field authorization.
         </p>
-        <div class="pending">
-          <strong>Encryption and other security details</strong>
-          Any encryption claim, and other security details beyond sign-in, will
-          be added.
-        </div>
+        <p>Service Notification Inc. is implementing the following policies:</p>
+        <ul>
+          <li>
+            The S3 bucket has “Block all public access” turned on, so job-site
+            photos are not publicly readable via a static URL.
+          </li>
+          <li>
+            Default server-side encryption is turned on for the S3 bucket where
+            pictures are stored.
+          </li>
+          <li>
+            DynamoDB partition keys include a strict Company id to store data.
+          </li>
+          <li>Role-based access control is used for data deletion.</li>
+          <li>
+            All traffic between the mobile/web app, APIs, DynamoDB, and S3 uses
+            TLS 1.2 or higher.
+          </li>
+        </ul>
 
         <h2>Other companies that process information</h2>
         <p>Stripe processes subscription payments and cancellations.</p>
-        <div class="pending">
-          <strong>Other subprocessors</strong>
-          The names of other companies that process information for Job Walk App
-          will be added.
-        </div>
+        <p>
+          iOS and Android in-app subscriptions will be through RevenueCat,
+          <a href="https://www.revenuecat.com/">https://www.revenuecat.com/</a>.
+        </p>
+        <p>
+          Stripe and RevenueCat are the companies named on this page.
+        </p>
 
         <h2>Effective date</h2>
         <div class="pending">
