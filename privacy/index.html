@@ -95,35 +95,33 @@
           login is saved. The subscription holder can invite people with Admin
           or Field authorization.
         </p>
+        <p>
+          Job Walk App keeps data in a database and storage on a secure AWS
+          platform.
+        </p>
         <p>Service Notification Inc. is implementing the following policies:</p>
         <ul>
           <li>
-            The S3 bucket has “Block all public access” turned on, so job-site
-            photos are not publicly readable via a static URL.
+            Public access to storage is blocked, so job-site photos are not
+            publicly readable via a static URL.
           </li>
           <li>
-            Default server-side encryption is turned on for the S3 bucket where
-            pictures are stored.
+            Default server-side encryption is on for the storage where pictures
+            are stored.
           </li>
-          <li>
-            DynamoDB partition keys include a strict Company id to store data.
-          </li>
+          <li>Database records are stored with a strict Company id.</li>
           <li>Role-based access control is used for data deletion.</li>
-          <li>
-            All traffic between the mobile/web app, APIs, DynamoDB, and S3 uses
-            TLS 1.2 or higher.
-          </li>
+          <li>Traffic uses TLS 1.2 or higher.</li>
         </ul>
 
         <h2>Other companies that process information</h2>
+        <p>AWS is the platform that provides database and storage.</p>
         <p>Stripe processes subscription payments and cancellations.</p>
         <p>
           iOS and Android in-app subscriptions will be through RevenueCat,
           <a href="https://www.revenuecat.com/">https://www.revenuecat.com/</a>.
         </p>
-        <p>
-          Stripe and RevenueCat are the companies named on this page.
-        </p>
+        <p>The companies named on this page are AWS, Stripe, and RevenueCat.</p>
 
         <h2>Effective date</h2>
         <div class="pending">
