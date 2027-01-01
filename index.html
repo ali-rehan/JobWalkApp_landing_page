@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Job Walk App for Site Surveys and Inspections</title>
+    <meta
+      name="description"
+      content="Job Walk App helps contractors collect job-walk information for equipment estimates, repairs, and upgrades. Inspection teams can use it too."
+    />
+    <link rel="canonical" href="https://jobwalkapp.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Job Walk App" />
+    <meta property="og:title" content="Job Walk App for Site Surveys and Inspections" />
+    <meta
+      property="og:description"
+      content="Job Walk App helps contractors collect job-walk information for equipment estimates, repairs, and upgrades. Inspection teams can use it too."
+    />
+    <meta property="og:url" content="https://jobwalkapp.com/" />
+    <meta property="og:image" content="https://jobwalkapp.com/images/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Job Walk App for Site Surveys and Inspections" />
+    <meta
+      name="twitter:description"
+      content="Job Walk App helps contractors collect job-walk information for equipment estimates, repairs, and upgrades. Inspection teams can use it too."
+    />
+    <meta name="twitter:image" content="https://jobwalkapp.com/images/og.jpg" />
+    <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#hero">
+          <img src="icons/logo.png" width="54" height="40" alt="" />
+          Job Walk App
+        </a>
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#industries">Industries</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <a class="login-desktop" href="https://apps.jobwalkapp.com">Log in</a>
+          <a class="btn btn-primary" href="#hero-prompt" data-start-trial>Try free</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="menu-panel"
+            aria-label="Open menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+              <path d="M3 6h16M3 11h16M3 16h16" fill="none" stroke="currentColor" stroke-width="2" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="menu-panel wrap" id="menu-panel">
+        <nav aria-label="Mobile">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#industries">Industries</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://apps.jobwalkapp.com">Log in</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero fade-in" id="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">For contractors who walk a job before the estimate.</p>
+            <h1>Get the right site details the first time.</h1>
+            <p class="lead">
+              Job Walk App helps your team collect the information an equipment replacement, repair, or
+              upgrade estimate needs. People with less experience can follow the same steps as the rest of
+              the crew.
+            </p>
+            <form class="prompt-card prompt-form" id="hero-prompt-form" novalidate>
+              <div class="field">
+                <label for="hero-prompt">What is your job walk for?</label>
+                <textarea
+                  id="hero-prompt"
+                  name="prompt"
+                  rows="3"
+                  placeholder="Replacing a rooftop HVAC unit at a commercial building"
+                ></textarea>
+                <p class="field-error" hidden></p>
+              </div>
+              <button class="btn btn-primary btn-block-sm" type="submit">
+                Create My First Template with AI, Free
+              </button>
+              <p class="trial-note">
+                30-day free trial. No card needed to start. Single Person Plan after signup. If you have not
+                subscribed, we send a reminder email before the trial ends.
+              </p>
+              <p class="flow-status" hidden></p>
+              <p class="muted" data-kept-text hidden></p>
+              <div class="hero-links">
+                <a href="#how-it-works">See how it works</a>
+              </div>
+              <div class="examples" aria-label="Example job walks">
+                <button class="chip" type="button" data-fill-prompt="HVAC rooftop unit replacement" data-source="hero">
+                  HVAC rooftop unit replacement
+                </button>
+                <button class="chip" type="button" data-fill-prompt="Electrical panel inspection" data-source="hero">
+                  Electrical panel inspection
+                </button>
+                <button class="chip" type="button" data-fill-prompt="Equipment repair walk" data-source="hero">
+                  Equipment repair walk
+                </button>
+                <button class="chip" type="button" data-fill-prompt="Building inspection" data-source="hero">
+                  Building inspection
+                </button>
+              </div>
+            </form>
+          </div>
+          <figure class="hero-media">
+            <picture>
+              <source srcset="images/hero.webp" type="image/webp" />
+              <img
+                src="images/hero.jpg"
+                width="864"
+                height="1152"
+                alt="A field technician in a mechanical room looking at a phone while following a job-walk step."
+              />
+            </picture>
+          </figure>
+        </div>
+      </section>
+
+      <section class="market-strip" aria-label="Who the product is for">
+        <div class="wrap">
+          <p>Works in the browser on a phone or computer. You can add it to the home screen.</p>
+          <p>
+            Primary: contractors estimating equipment replacement, repairs, and upgrades. Also: project,
+            safety, building, school, and other inspections.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="problem">
+        <div class="wrap">
+          <h2>One missed detail can cost the job.</h2>
+          <p class="section-copy">
+            Send someone without the experience and details get missed. Send your best estimator every time
+            and the cost of estimating climbs.
+          </p>
+          <div class="problem-grid">
+            <figure class="media-frame">
+              <picture>
+                <source srcset="images/problem.webp" type="image/webp" />
+                <img
+                  src="images/problem.jpg"
+                  width="1152"
+                  height="864"
+                  alt="A work table with crumpled paper notes, a clipboard, a tape measure, work gloves, and a phone showing unlabeled job-site photos."
+                  loading="lazy"
+                />
+              </picture>
+            </figure>
+            <div class="card-grid">
+              <article class="card">
+                <h3>Senior time on every walk.</h3>
+                <p>Experienced estimators and technicians go along so the right questions get asked.</p>
+              </article>
+              <article class="card">
+                <h3>Gaps found too late.</h3>
+                <p>
+                  A missed measurement or access issue can mean a return visit or a job priced with missing
+                  facts.
+                </p>
+              </article>
+              <article class="card">
+                <h3>Notes in one place, photos in another.</h3>
+                <p>
+                  Someone has to sort paper notes and phone pictures before the estimate or proposal can
+                  start.
+                </p>
+              </article>
+            </div>
+          </div>
+          <div class="compare">
+            <article class="compare-card">
+              <h3>Before</h3>
+              <p>Paper notes and unsorted photos.</p>
+            </article>
+            <article class="compare-card after">
+              <h3>After</h3>
+              <p>One walk record with notes and photos on each step.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="wrap">
+          <h2>Put your experience into every job walk.</h2>
+          <p class="section-copy">
+            Create a template with AI, or paste the steps you already use. Job Walk App then guides the next
+            person through those items.
+          </p>
+          <div class="solution-grid">
+            <figure class="media-frame">
+              <picture>
+                <source srcset="images/solution.webp" type="image/webp" />
+                <img
+                  src="images/solution.jpg"
+                  width="864"
+                  height="1152"
+                  alt="A technician at a table reviewing a tidy walk record on a laptop, with a notebook and tape measure nearby."
+                  loading="lazy"
+                />
+              </picture>
+            </figure>
+            <div>
+              <ol class="steps">
+                <li class="step is-active">
+                  <p class="step-label">Step 01</p>
+                  <h3>Describe it.</h3>
+                  <p>
+                    Tell Job Walk App the goal of the job walk. AI can build a template, or you can paste
+                    text lines. You can edit any template and save it.
+                  </p>
+                </li>
+                <li class="step">
+                  <p class="step-label">Step 02</p>
+                  <h3>Walk it.</h3>
+                  <p>The app guides the person through each step. Notes and photos save on that step.</p>
+                </li>
+                <li class="step">
+                  <p class="step-label">Step 03</p>
+                  <h3>Draft it.</h3>
+                  <p>
+                    AI helps produce a proposal from the completed walk. You review it before it goes out.
+                  </p>
+                </li>
+                <li class="step">
+                  <p class="step-label">Step 04</p>
+                  <h3>Share it.</h3>
+                  <p>
+                    Send selected information to a vendor or subcontractor to get a quote. You choose what
+                    that person sees.
+                  </p>
+                </li>
+              </ol>
+              <a class="btn btn-primary btn-block-sm" href="#hero-prompt" data-start-trial>
+                Create My First Template with AI, Free
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="wrap">
+          <h2>Built for the way field teams actually work.</h2>
+          <div class="feature-grid">
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="6" y="4" width="20" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M11 12h10M11 17h10M11 22h6" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>AI templates, or paste a list.</h3>
+              <p>Create a template with AI, or paste one step per line. Edit any template as your process improves.</p>
+            </article>
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="4" y="10" width="24" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="16" cy="18" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M11 10l2-4h6l2 4" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>Notes and photos on each step.</h3>
+              <p>Each step keeps its own notes and photos, so the office is not matching a camera roll later.</p>
+            </article>
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M8 4h12l6 6v18H8z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M20 4v6h6M12 16h10M12 21h8" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>AI proposals.</h3>
+              <p>Turn a completed walk into a proposal draft that a person still reviews.</p>
+            </article>
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M16 17v11M16 28l-4-4M16 28l4-4" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>Selected vendor share.</h3>
+              <p>Send only the information a vendor or subcontractor needs in order to quote.</p>
+            </article>
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M4 26c1.5-5 5-7 8-7s6.5 2 8 7" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M22 11h6M25 8v6" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>Outside access.</h3>
+              <p>Give someone else access to do the job walk. The survey report shows up in your app.</p>
+            </article>
+            <article class="card feature-card">
+              <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="5" y="8" width="22" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M5 13h22M11 8V6h10v2" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <h3>Admin and Field invites.</h3>
+              <p>Invite people with Admin or Field authorization.</p>
+            </article>
+          </div>
+
+          <div class="share-demo">
+            <p class="example-label">Example</p>
+            <h3>Choose what a vendor sees.</h3>
+            <p class="share-meta">
+              This sample uses placeholder names. A public share can also show the project name, customer
+              name, and address with the selected lines.
+            </p>
+            <div class="share-grid">
+              <div>
+                <p class="muted">Include these steps</p>
+                <label class="switch-row">
+                  <span>Roof access</span>
+                  <input type="checkbox" data-share-step="Roof access" checked />
+                </label>
+                <label class="switch-row">
+                  <span>Unit nameplate</span>
+                  <input type="checkbox" data-share-step="Unit nameplate" checked />
+                </label>
+                <label class="switch-row">
+                  <span>Internal pricing notes</span>
+                  <input type="checkbox" data-share-step="Internal pricing notes" />
+                </label>
+                <label class="switch-row">
+                  <span>Electrical disconnect</span>
+                  <input type="checkbox" data-share-step="Electrical disconnect" checked />
+                </label>
+              </div>
+              <div class="vendor-view">
+                <h3>Vendor view</h3>
+                <p>Project: Example project</p>
+                <p>Customer: Example customer</p>
+                <p>Address: Example address</p>
+                <ul id="vendor-lines"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="industries">
+        <div class="wrap">
+          <h2>Use it on the walks you already do.</h2>
+          <div class="tabs" role="tablist" aria-label="Markets">
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              id="tab-primary"
+              aria-controls="panel-primary"
+              aria-selected="true"
+            >
+              Equipment replacement, repairs, and upgrades
+            </button>
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              id="tab-secondary"
+              aria-controls="panel-secondary"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Project, safety, building, school, and other inspections
+            </button>
+          </div>
+          <div
+            class="industry-panel"
+            role="tabpanel"
+            id="panel-primary"
+            aria-labelledby="tab-primary"
+          >
+            <h3>Rooftop unit replacement</h3>
+            <p>Sample questions for this walk. They are examples, not a customer checklist.</p>
+            <ul>
+              <li>Unit nameplate</li>
+              <li>Roof access</li>
+              <li>Electrical disconnect</li>
+            </ul>
+            <button
+              class="btn btn-secondary"
+              type="button"
+              data-fill-prompt="Rooftop unit replacement"
+              data-source="industry"
+            >
+              Use this example
+            </button>
+          </div>
+          <div
+            class="industry-panel"
+            role="tabpanel"
+            id="panel-secondary"
+            aria-labelledby="tab-secondary"
+            hidden
+          >
+            <h3>Building inspection</h3>
+            <p>Sample questions for this walk. They are examples, not a customer checklist.</p>
+            <ul>
+              <li>Existing conditions</li>
+              <li>Access</li>
+              <li>Photos of the areas in scope</li>
+            </ul>
+            <button
+              class="btn btn-secondary"
+              type="button"
+              data-fill-prompt="Building inspection"
+              data-source="industry"
+            >
+              Use this example
+            </button>
+          </div>
+          <div class="band">
+            <h2>New to the job? Know what to ask.</h2>
+            <p>
+              Job Walk App helps a less experienced person collect the information the estimate needs.
+              Experienced staff still review the work and approve the estimate and proposal.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="wrap">
+          <h2>Two plans. Start with a 30-day free trial.</h2>
+          <p class="section-copy">New signups start on the Single Person Plan.</p>
+          <div class="price-grid">
+            <article class="price-card">
+              <h3>Single Person Plan</h3>
+              <p class="price">$19/month</p>
+              <ul>
+                <li>Create templates with AI.</li>
+                <li>Create templates from pasted text lines.</li>
+                <li>Send selected information to vendors and subcontractors to get quotes.</li>
+                <li>20 job walks or inspections per month.</li>
+                <li>Job walks or inspections after that limit are charged $3 each.</li>
+                <li>30-day free trial.</li>
+                <li>After the 30-day trial, use stops until they subscribe.</li>
+              </ul>
+            </article>
+            <article class="price-card">
+              <h3>Team Plan</h3>
+              <p class="price">$290/month</p>
+              <ul>
+                <li>Create templates with AI.</li>
+                <li>Create templates from pasted text lines.</li>
+                <li>Send selected information to vendors and subcontractors to get quotes.</li>
+                <li>
+                  Management and Admin can see all job walks. Field sales and technical staff see their own
+                  job walks.
+                </li>
+                <li>
+                  Share job walks with estimating teams for pricing, and with management for approvals
+                  before proposals go out.
+                </li>
+                <li>200 job walks or inspections per month.</li>
+                <li>Job walks or inspections after that limit are charged $3 each.</li>
+                <li>30-day free trial.</li>
+                <li>After the 30-day trial, use stops until they subscribe.</li>
+              </ul>
+            </article>
+          </div>
+          <p class="price-note">
+            Start with a 30-day free trial. You can continue without a card. A new signup is treated as the
+            Single Person Plan. If you have not subscribed, the system sends a reminder email before the
+            30-day trial ends. After the 30-day trial, use stops until they subscribe. Walks after the plan
+            limit are charged $3 each.
+          </p>
+          <a class="btn btn-primary btn-block-sm" href="#hero-prompt" data-start-trial>
+            Create My First Template with AI, Free
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <h2>FAQ</h2>
+          <div class="faq-list">
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+                  Who can use it?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-1" hidden>
+                Owners, estimators, sales staff, and field technicians at contractor companies. Inspection
+                companies can use it for project, safety, building, school, and other inspections.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                  How do I sign in?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-2" hidden>
+                With a mobile number or email, then a code. There is no password. The session lasts 12
+                hours, or 30 days if you save login.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                  Can I edit templates?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-3" hidden>Yes, you can edit templates.</div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                  Can I make a template without AI?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-4" hidden>
+                Yes. Paste the steps as text lines, and the system creates the template.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                  What can a vendor see?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-5" hidden>Only what you include on that share.</div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+                  Which devices work?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-6" hidden>
+                Today the live product is a web app that can sit on a phone home screen.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-7" id="faq-btn-7">
+                  Can outside people do job walks for me?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-7" hidden>
+                Yes. You can give someone else access to do the job walk. The survey report shows up in your
+                app.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-8" id="faq-btn-8">
+                  Does it replace an experienced estimator?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-8" hidden>
+                No. The app helps a less experienced person collect the required information for the
+                estimate. Experienced staff still review the work and approve the estimate and proposal.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-9" id="faq-btn-9">
+                  How is my data protected?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-9" hidden>
+                The app requires authentication. You sign in with a code sent to your email or mobile
+                device. The session lasts 12 hours, or 30 days if login is saved. The subscription holder
+                can invite people with Admin or Field authorization.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-10" id="faq-btn-10">
+                  Do I need a card to start?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-10" hidden>
+                No. After you preview your first template, you can set up Stripe or continue without a
+                credit card.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-11" id="faq-btn-11">
+                  Which plan do I start on?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-11" hidden>
+                A new signup is treated as the Single Person Plan.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-12" id="faq-btn-12">
+                  What if I have not subscribed before the trial ends?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-12" hidden>
+                The system sends a reminder email before the 30-day trial ends.
+              </div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-13" id="faq-btn-13">
+                  What happens after the 30-day trial?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-13" hidden>Use stops until they subscribe.</div>
+            </article>
+            <article class="faq-item">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="faq-14" id="faq-btn-14">
+                  What happens if I go over the plan limit?
+                  <span aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div class="answer" id="faq-14" hidden>
+                Job walks or inspections after the stated limit are charged $3 each.
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-cta" id="final-cta">
+        <div class="wrap">
+          <h2>Make your next job walk the complete one.</h2>
+          <form class="prompt-card prompt-form" id="final-prompt-form" novalidate>
+            <div class="field">
+              <label for="final-prompt">What is your job walk for?</label>
+              <textarea
+                id="final-prompt"
+                name="prompt"
+                rows="3"
+                placeholder="Replacing a rooftop HVAC unit at a commercial building"
+              ></textarea>
+              <p class="field-error" hidden></p>
+            </div>
+            <button class="btn btn-primary btn-block-sm" type="submit">
+              Create My First Template with AI, Free
+            </button>
+            <p class="trial-note">
+              30-day free trial. No card needed to start. Single Person Plan after signup. If you have not
+              subscribed, we send a reminder email before the trial ends.
+            </p>
+            <p class="flow-status" hidden></p>
+            <p class="muted" data-kept-text hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <a class="brand" href="#hero">
+          <img src="icons/logo.png" width="54" height="40" alt="" />
+          Job Walk App
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#how-it-works">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#industries">Industries</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://apps.jobwalkapp.com">Log in</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="sticky-cta">
+      <a class="btn btn-primary" href="#hero-prompt" data-start-trial>
+        Create My First Template with AI, Free
+      </a>
+    </div>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
