@@ -109,10 +109,22 @@ a:focus-visible {
   min-height: 48px;
   display: inline-flex;
   align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  display: block;
+  width: 48px;
+  height: auto;
 }
 
 .brand:hover,
 .brand:focus-visible {
+  text-decoration: none;
+}
+
+.brand:hover span,
+.brand:focus-visible span {
   text-decoration: underline;
 }
 
