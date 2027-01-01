@@ -124,9 +124,9 @@ a:focus-visible {
 }
 
 .brand img {
-  width: 36px;
-  height: 36px;
-  border-radius: 6px;
+  width: auto;
+  height: 40px;
+  border-radius: 4px;
 }
 
 .nav-desktop {
